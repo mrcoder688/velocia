@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a0f">
+    <title>Velocia | Coches de Lujo y Deportivos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo">
+            <span class="logo-icon">V</span>
+            <span class="logo-text">VELOC<span class="accent">IA</span></span>
+        </a>
+        <div class="nav-links">
+            <a href="#showroom" class="nav-link">Showroom</a>
+            <a href="#brands" class="nav-link">Marcas</a>
+            <a href="#compare" class="nav-link">Comparar</a>
+            <a href="#experience" class="nav-link">Experiencia</a>
+            <a href="#contact" class="nav-link nav-cta">Test Drive</a>
+        </div>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#showroom" class="mobile-link">Showroom</a>
+        <a href="#brands" class="mobile-link">Marcas</a>
+        <a href="#compare" class="mobile-link">Comparar</a>
+        <a href="#experience" class="mobile-link">Experiencia</a>
+        <a href="#contact" class="mobile-link mobile-cta">Test Drive</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video" poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-sports-car-driving-through-a-tunnel-at-night-34567-large.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="line"></span>
+                <span class="text">Supercars & Luxury</span>
+                <span class="line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">La velocidad</span>
+                <span class="title-line">hecha <span class="accent">arte</span></span>
+            </h1>
+            <p class="hero-subtitle">
+                Descubre la colección más exclusiva de superdeportivos y vehículos de lujo. 
+                Cada modelo, una obra maestra de ingeniería.
+            </p>
+            <div class="hero-cta">
+                <a href="#showroom" class="btn-primary">
+                    <span>Explorar colección</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn-secondary">Reservar test drive</a>
+            </div>
+        </div>
+        
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="stat-value">350+</span>
+                <span class="stat-label">km/h máx</span>
+            </div>
+            <div class="hero-stat">
+                <span class="stat-value">2.8s</span>
+                <span class="stat-label">0-100 km/h</span>
+            </div>
+            <div class="hero-stat">
+                <span class="stat-value">1500+</span>
+                <span class="stat-label">CV</span>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span>Descubrir</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Section -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <span>Ferrari</span>
+            <span class="sep">◆</span>
+            <span>Lamborghini</span>
+            <span class="sep">◆</span>
+            <span>Porsche</span>
+            <span class="sep">◆</span>
+            <span>McLaren</span>
+            <span class="sep">◆</span>
+            <span>Aston Martin</span>
+            <span class="sep">◆</span>
+            <span>Bugatti</span>
+            <span class="sep">◆</span>
+            <span>Rolls-Royce</span>
+            <span class="sep">◆</span>
+            <span>Bentley</span>
+            <span class="sep">◆</span>
+            <span>Maserati</span>
+            <span class="sep">◆</span>
+            <span>Ferrari</span>
+            <span class="sep">◆</span>
+            <span>Lamborghini</span>
+            <span class="sep">◆</span>
+            <span>Porsche</span>
+            <span class="sep">◆</span>
+            <span>McLaren</span>
+            <span class="sep">◆</span>
+            <span>Aston Martin</span>
+            <span class="sep">◆</span>
+            <span>Bugatti</span>
+            <span class="sep">◆</span>
+            <span>Rolls-Royce</span>
+            <span class="sep">◆</span>
+            <span>Bentley</span>
+            <span class="sep">◆</span>
+            <span>Maserati</span>
+            <span class="sep">◆</span>
+        </div>
+    </section>
+
+    <!-- Showroom / Car Catalog -->
+    <section class="showroom" id="showroom">
+        <div class="section-header">
+            <span class="section-eyebrow">Showroom</span>
+            <h2 class="section-title">Colección Exclusiva</h2>
+            <p class="section-subtitle">Selecciona entre los modelos más prestigiosos del mercado</p>
+        </div>
+
+        <!-- Search Filters -->
+        <div class="filters-container">
+            <div class="filters-grid">
+                <div class="filter-group">
+                    <label>Marca</label>
+                    <select id="filterBrand">
+                        <option value="">Todas las marcas</option>
+                        <option value="ferrari">Ferrari</option>
+                        <option value="lamborghini">Lamborghini</option>
+                        <option value="porsche">Porsche</option>
+                        <option value="mclaren">McLaren</option>
+                        <option value="aston-martin">Aston Martin</option>
+                        <option value="bugatti">Bugatti</option>
+                        <option value="rolls-royce">Rolls-Royce</option>
+                        <option value="bentley">Bentley</option>
+                        <option value="maserati">Maserati</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Tipo</label>
+                    <select id="filterType">
+                        <option value="">Todos los tipos</option>
+                        <option value="superdeportivo">Superdeportivo</option>
+                        <option value="deportivo">Deportivo</option>
+                        <option value="lujo">Lujo</option>
+                        <option value="suv-lujo">SUV de Lujo</option>
+                        <option value="berlina">Berlina</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Precio máximo</label>
+                    <select id="filterPrice">
+                        <option value="">Sin límite</option>
+                        <option value="200000">200.000 €</option>
+                        <option value="500000">500.000 €</option>
+                        <option value="1000000">1.000.000 €</option>
+                        <option value="2000000">2.000.000 €</option>
+                        <option value="5000000">5.000.000 €</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Ordenar por</label>
+                    <select id="filterSort">
+                        <option value="relevance">Relevancia</option>
+                        <option value="price-asc">Precio: menor a mayor</option>
+                        <option value="price-desc">Precio: mayor a menor</option>
+                        <option value="power">Potencia</option>
+                        <option value="year">Año: más reciente</option>
+                    </select>
+                </div>
+            </div>
+            <button class="btn-filter" id="btnFilter">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+                </svg>
+                Aplicar filtros
+            </button>
+        </div>
+
+        <!-- Cars Grid -->
+        <div class="cars-grid" id="carsGrid">
+            <!-- Ferrari SF90 -->
+            <article class="car-card" data-brand="ferrari" data-type="superdeportivo" data-price="550000" data-power="1000" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80" alt="Ferrari SF90" loading="lazy">
+                    <div class="car-badge">Nuevo</div>
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="sf90">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Ferrari</div>
+                    <h3 class="car-name">SF90 Stradale</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1.000 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>2.5s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>340 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">550.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Lamborghini Revuelto -->
+            <article class="car-card" data-brand="lamborghini" data-type="superdeportivo" data-price="650000" data-power="1015" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80" alt="Lamborghini Revuelto" loading="lazy">
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="revuelto">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Lamborghini</div>
+                    <h3 class="car-name">Revuelto</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1.015 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>2.5s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>350 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">650.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Porsche 911 GT3 RS -->
+            <article class="car-card" data-brand="porsche" data-type="deportivo" data-price="320000" data-power="525" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=800&q=80" alt="Porsche 911 GT3 RS" loading="lazy">
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="gt3rs">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Porsche</div>
+                    <h3 class="car-name">911 GT3 RS</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>525 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>3.2s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>296 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">320.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- McLaren 750S -->
+            <article class="car-card" data-brand="mclaren" data-type="superdeportivo" data-price="380000" data-power="750" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1626668893632-6f3d4466d22f?w=800&q=80" alt="McLaren 750S" loading="lazy">
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="750s">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">McLaren</div>
+                    <h3 class="car-name">750S</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>750 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>2.8s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>332 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">380.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Aston Martin Vantage -->
+            <article class="car-card" data-brand="aston-martin" data-type="deportivo" data-price="280000" data-power="665" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80" alt="Aston Martin Vantage" loading="lazy">
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="vantage">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Aston Martin</div>
+                    <h3 class="car-name">Vantage</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>665 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>3.4s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>325 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">280.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bugatti Chiron -->
+            <article class="car-card" data-brand="bugatti" data-type="superdeportivo" data-price="3000000" data-power="1500" data-year="2023">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1566008885218-90abf9200ddb?w=800&q=80" alt="Bugatti Chiron" loading="lazy">
+                    <div class="car-badge exclusive">Exclusivo</div>
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="chiron">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Bugatti</div>
+                    <h3 class="car-name">Chiron Super Sport</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1.600 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>2.4s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>440 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">3.000.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Rolls-Royce Spectre -->
+            <article class="car-card" data-brand="rolls-royce" data-type="lujo" data-price="450000" data-power="585" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1631295868223-63265b40d9e4?w=800&q=80" alt="Rolls-Royce Spectre" loading="lazy">
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="spectre">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Rolls-Royce</div>
+                    <h3 class="car-name">Spectre</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>585 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>4.5s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>250 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">450.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bentley Continental GT -->
+            <article class="car-card" data-brand="bentley" data-type="lujo" data-price="280000" data-power="659" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="Bentley Continental GT" loading="lazy">
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="continental">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Bentley</div>
+                    <h3 class="car-name">Continental GT Speed</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>659 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>3.5s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>335 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">280.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Maserati MC20 -->
+            <article class="car-card" data-brand="maserati" data-type="superdeportivo" data-price="260000" data-power="630" data-year="2024">
+                <div class="car-image">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80" alt="Maserati MC20" loading="lazy">
+                    <div class="car-overlay">
+                        <button class="btn-view" data-car="mc20">Ver ficha técnica</button>
+                    </div>
+                </div>
+                <div class="car-content">
+                    <div class="car-brand">Maserati</div>
+                    <h3 class="car-name">MC20</h3>
+                    <div class="car-specs">
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>630 CV</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>2.9s</span>
+                        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>325 km/h</span>
+                    </div>
+                    <div class="car-footer">
+                        <span class="car-price">260.000 €</span>
+                        <a href="#contact" class="car-link">Reservar</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands" id="brands">
+        <div class="section-header">
+            <span class="section-eyebrow">Marcas</span>
+            <h2 class="section-title">Las mejores del mundo</h2>
+        </div>
+        <div class="brands-grid">
+            <div class="brand-card" data-brand="ferrari">
+                <div class="brand-logo">F</div>
+                <h3>Ferrari</h3>
+                <p>Italia</p>
+                <span class="brand-count">12 modelos</span>
+            </div>
+            <div class="brand-card" data-brand="lamborghini">
+                <div class="brand-logo">L</div>
+                <h3>Lamborghini</h3>
+                <p>Italia</p>
+                <span class="brand-count">8 modelos</span>
+            </div>
+            <div class="brand-card" data-brand="porsche">
+                <div class="brand-logo">P</div>
+                <h3>Porsche</h3>
+                <p>Alemania</p>
+                <span class="brand-count">15 modelos</span>
+            </div>
+            <div class="brand-card" data-brand="mclaren">
+                <div class="brand-logo">M</div>
+                <h3>McLaren</h3>
+                <p>Reino Unido</p>
+                <span class="brand-count">6 modelos</span>
+            </div>
+            <div class="brand-card" data-brand="aston-martin">
+                <div class="brand-logo">A</div>
+                <h3>Aston Martin</h3>
+                <p>Reino Unido</p>
+                <span class="brand-count">7 modelos</span>
+            </div>
+            <div class="brand-card" data-brand="bugatti">
+                <div class="brand-logo">B</div>
+                <h3>Bugatti</h3>
+                <p>Francia</p>
+                <span class="brand-count">3 modelos</span>
+            </div>
+            <div class="brand-card" data-brand="rolls-royce">
+                <div class="brand-logo">R</div>
+                <h3>Rolls-Royce</h3>
+                <p>Reino Unido</p>
+                <span class="brand-count">5 modelos</span>
+            </div>
+            <div class="brand-card" data-brand="bentley">
+                <div class="brand-logo">B</div>
+                <h3>Bentley</h3>
+                <p>Reino Unido</p>
+                <span class="brand-count">6 modelos</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compare Section -->
+    <section class="compare" id="compare">
+        <div class="section-header">
+            <span class="section-eyebrow">Comparador</span>
+            <h2 class="section-title">Compara modelos</h2>
+            <p class="section-subtitle">Selecciona dos coches para comparar sus especificaciones</p>
+        </div>
+        <div class="compare-container">
+            <div class="compare-slots">
+                <div class="compare-slot" id="slot1">
+                    <div class="slot-placeholder">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M14 16H9m10 0h3v-3.15a1 1 0 00-.84-.99L16 11l-2.7-3.6a1 1 0 00-.8-.4H5.24a2 2 0 00-1.8 1.1l-.8 1.63A6 6 0 002 12.42V16h2"/>
+                            <circle cx="6.5" cy="16.5" r="2.5"/>
+                            <circle cx="16.5" cy="16.5" r="2.5"/>
+                        </svg>
+                        <span>Selecciona coche 1</span>
+                    </div>
+                </div>
+                <div class="compare-vs">VS</div>
+                <div class="compare-slot" id="slot2">
+                    <div class="slot-placeholder">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M14 16H9m10 0h3v-3.15a1 1 0 00-.84-.99L16 11l-2.7-3.6a1 1 0 00-.8-.4H5.24a2 2 0 00-1.8 1.1l-.8 1.63A6 6 0 002 12.42V16h2"/>
+                            <circle cx="6.5" cy="16.5" r="2.5"/>
+                            <circle cx="16.5" cy="16.5" r="2.5"/>
+                        </svg>
+                        <span>Selecciona coche 2</span>
+                    </div>
+                </div>
+            </div>
+            <div class="compare-results" id="compareResults" style="display: none;">
+                <div class="compare-table">
+                    <div class="compare-row header">
+                        <span>Especificación</span>
+                        <span id="compareName1">Coche 1</span>
+                        <span id="compareName2">Coche 2</span>
+                    </div>
+                    <div class="compare-row">
+                        <span>Potencia</span>
+                        <span id="comparePower1">-</span>
+                        <span id="comparePower2">-</span>
+                    </div>
+                    <div class="compare-row">
+                        <span>Aceleración 0-100</span>
+                        <span id="compareAccel1">-</span>
+                        <span id="compareAccel2">-</span>
+                    </div>
+                    <div class="compare-row">
+                        <span>Velocidad máxima</span>
+                        <span id="compareSpeed1">-</span>
+                        <span id="compareSpeed2">-</span>
+                    </div>
+                    <div class="compare-row">
+                        <span>Precio</span>
+                        <span id="comparePrice1">-</span>
+                        <span id="comparePrice2">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="experience-video">
+            <video autoplay muted loop playsinline>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-driving-a-sports-car-through-a-mountain-road-34568-large.mp4" type="video/mp4">
+            </video>
+            <div class="experience-overlay"></div>
+        </div>
+        <div class="experience-content">
+            <span class="section-eyebrow light">Experiencia</span>
+            <h2>La velocidad se siente</h2>
+            <p>Reserva tu test drive y siente la potencia de un superdeportivo en primera persona. Nuestros especialistas te guiarán en una experiencia inolvidable.</p>
+            <div class="experience-features">
+                <div class="exp-feature">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 6v6l4 2"/>
+                    </svg>
+                    <h4>30 minutos</h4>
+                    <p>Duración del test drive</p>
+                </div>
+                <div class="exp-feature">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                    <h4>Seguro incluido</h4>
+                    <p>Cobertura completa</p>
+                </div>
+                <div class="exp-feature">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    <h4>Experto asignado</h4>
+                    <p>Acompañamiento personalizado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-eyebrow">Contacto</span>
+                <h2>Reserva tu experiencia</h2>
+                <p>Completa el formulario y nuestro equipo se pondrá en contacto contigo en menos de 24 horas.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                        </svg>
+                        <span>+34 900 800 700</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <span>info@velocia.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Paseo de la Castellana 100, Madrid</span>
+                    </div>
+                </div>
+                
+                <a href="https://wa.me/34900800700" class="btn-whatsapp" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Contactar por WhatsApp
+                </a>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">Nombre</label>
+                        <input type="text" id="firstName" name="firstName" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Apellidos</label>
+                        <input type="text" id="lastName" name="lastName" required placeholder="Tus apellidos">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Teléfono</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+34 600 000 000">
+                </div>
+                <div class="form-group">
+                    <label for="interest">Modelo de interés</label>
+                    <select id="interest" name="interest">
+                        <option value="">Selecciona un modelo</option>
+                        <option value="sf90">Ferrari SF90 Stradale</option>
+                        <option value="revuelto">Lamborghini Revuelto</option>
+                        <option value="gt3rs">Porsche 911 GT3 RS</option>
+                        <option value="750s">McLaren 750S</option>
+                        <option value="vantage">Aston Martin Vantage</option>
+                        <option value="chiron">Bugatti Chiron</option>
+                        <option value="spectre">Rolls-Royce Spectre</option>
+                        <option value="continental">Bentley Continental GT</option>
+                        <option value="mc20">Maserati MC20</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="experience">Tipo de experiencia</label>
+                    <select id="experience" name="experience">
+                        <option value="">Selecciona una opción</option>
+                        <option value="test-drive">Test Drive (30 min)</option>
+                        <option value="info">Información detallada</option>
+                        <option value="visit">Visita al showroom</option>
+                        <option value="purchase">Compra</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Cuéntanos qué buscas..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span>Enviar solicitud</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="footer-logo">VELOC<span class="accent">IA</span></span>
+                <p>La experiencia definitiva en superdeportivos y vehículos de lujo.</p>
+                <div class="footer-social">
+                    <a href="https://instagram.com/velocia" target="_blank" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <circle cx="12" cy="12" r="5"/>
+                            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </a>
+                    <a href="https://youtube.com/velocia" target="_blank" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+                        </svg>
+                    </a>
+                    <a href="https://tiktok.com/@velocia" target="_blank" aria-label="TikTok">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Modelos</h4>
+                <a href="#showroom">Superdeportivos</a>
+                <a href="#showroom">Deportivos</a>
+                <a href="#showroom">Lujo</a>
+                <a href="#showroom">SUV de Lujo</a>
+            </div>
+            <div class="footer-links">
+                <h4>Servicios</h4>
+                <a href="#contact">Test Drive</a>
+                <a href="#contact">Configurador</a>
+                <a href="#contact">Financiación</a>
+                <a href="#contact">Seguros</a>
+            </div>
+            <div class="footer-links">
+                <h4>Empresa</h4>
+                <a href="#experience">Sobre nosotros</a>
+                <a href="#experience">Showroom</a>
+                <a href="#contact">Contacto</a>
+                <a href="#">Prensa</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Velocia. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Privacidad</a>
+                <a href="#">Términos</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/34900800700" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Car Detail Modal -->
+    <div class="modal" id="carModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
